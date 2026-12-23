@@ -53,13 +53,12 @@ export default function GuestHome({
         </Box>
 
         <Box sx={{ display: "flex", alignItems: "baseline", justifyContent: "center", gap: 0.5, mb: 0.5 }}>
-          <Typography sx={{ fontFamily: "Georgia, serif", fontSize: 28, letterSpacing: 4, color: "primary.main", textShadow: "0 1px 1px rgba(200,164,92,0.2), 0 -1px 0 rgba(255,255,255,0.5)" }}>CAKE &amp; CO</Typography>
+          <Typography sx={{ fontFamily: "'Noto Serif SC', serif", fontSize: 28, letterSpacing: 6, color: "primary.main", textShadow: "0 1px 1px rgba(200,164,92,0.2), 0 -1px 0 rgba(255,255,255,0.5)" }}>汀</Typography>
           <Box sx={{ width: 9, height: 9, borderRadius: "50%", background: "linear-gradient(135deg, #E8D080 0%, #C8A45C 30%, #B8922E 60%, #C8A45C 100%)", boxShadow: "0 1px 3px rgba(200,164,92,0.5), inset 0 1px 1px rgba(255,255,255,0.5)", animation: `${foilShimmer} 3s ease-in-out infinite` }} />
+          <Typography sx={{ fontFamily: "'Noto Serif SC', serif", fontSize: 28, letterSpacing: 6, color: "primary.main", textShadow: "0 1px 1px rgba(200,164,92,0.2), 0 -1px 0 rgba(255,255,255,0.5)" }}>作</Typography>
         </Box>
         <Box sx={{ display: "flex", alignItems: "baseline", justifyContent: "center", gap: 1, mb: 2 }}>
-          <Typography sx={{ fontFamily: "'Noto Serif SC', serif", fontSize: 18, letterSpacing: 6, color: "primary.main" }}>汀</Typography>
-          <Box sx={{ width: 5, height: 5, borderRadius: "50%", background: "linear-gradient(135deg, #E8D080, #C8A45C, #B8922E)", boxShadow: "0 1px 2px rgba(200,164,92,0.5)" }} />
-          <Typography sx={{ fontFamily: "'Noto Serif SC', serif", fontSize: 18, letterSpacing: 6, color: "primary.main" }}>作</Typography>
+          <Typography sx={{ fontFamily: "'Helvetica Neue', Helvetica, Arial, sans-serif", fontSize: 13, letterSpacing: 6, color: "primary.main" }}>LAYERLY</Typography>
         </Box>
         <Typography variant="body2" color="text.secondary" sx={{ fontSize: 13, letterSpacing: "0.05em" }}>
           {t("brand.tagline")}

@@ -9,8 +9,8 @@ export default defineConfig({
     VitePWA({
       registerType: "autoUpdate",
       manifest: {
-        name: "Cake & Co. 汀·作",
-        short_name: "Cake & Co.",
+        name: "汀·作 LAYERLY",
+        short_name: "汀·作",
         description: "五星饼房精品甜点",
         theme_color: "#3C2415",
         background_color: "#FFF9F0",

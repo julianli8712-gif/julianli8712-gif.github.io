@@ -78,12 +78,12 @@ export default function GuestPage() {
             <BrandDot size={12} />
           </IconButton>
           <Box sx={{ textAlign: "center" }}>
-            <Typography sx={{ fontFamily: "Georgia, serif", fontSize: 18, letterSpacing: 3, color: "primary.main", lineHeight: 1.2 }}>CAKE &amp; CO</Typography>
             <Box sx={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 0.5 }}>
-              <Typography sx={{ fontFamily: "'Noto Serif SC', serif", fontSize: 12, letterSpacing: 4, color: "primary.main" }}>汀</Typography>
-              <BrandDot size={4} />
-              <Typography sx={{ fontFamily: "'Noto Serif SC', serif", fontSize: 12, letterSpacing: 4, color: "primary.main" }}>作</Typography>
+              <Typography sx={{ fontFamily: "'Noto Serif SC', serif", fontSize: 18, letterSpacing: 3, color: "primary.main", lineHeight: 1.2 }}>汀</Typography>
+              <BrandDot size={5} />
+              <Typography sx={{ fontFamily: "'Noto Serif SC', serif", fontSize: 18, letterSpacing: 3, color: "primary.main", lineHeight: 1.2 }}>作</Typography>
             </Box>
+            <Typography sx={{ fontFamily: "'Helvetica Neue', Helvetica, Arial, sans-serif", fontSize: 9, letterSpacing: 4, color: "primary.main", lineHeight: 1.4, mt: 0.25 }}>LAYERLY</Typography>
           </Box>
           <Box sx={{ display: "flex", gap: 0.5, alignItems: "center" }}>
             <Button onClick={() => setView({ name: "order-lookup" })} size="small" sx={{ minWidth: 40, fontSize: 10, color: "text.secondary", textTransform: "none" }}>
@@ -111,8 +111,8 @@ export default function GuestPage() {
           <BrandDot size={6} />
           <Box sx={{ flex: 0, width: 40, height: "1px", bgcolor: "rgba(200,164,92,0.15)" }} />
         </Box>
-        <Typography sx={{ fontFamily: "Georgia, serif", fontSize: 12, letterSpacing: 2, color: "rgba(60,36,21,0.4)" }}>CAKE &amp; CO</Typography>
-        <Typography sx={{ fontFamily: "'Noto Serif SC', serif", fontSize: 10, letterSpacing: 3, color: "rgba(60,36,21,0.35)" }}>{t("footer.subbrand")}</Typography>
+        <Typography sx={{ fontFamily: "'Noto Serif SC', serif", fontSize: 12, letterSpacing: 3, color: "rgba(60,36,21,0.4)" }}>{t("footer.brand")}</Typography>
+        <Typography sx={{ fontFamily: "'Helvetica Neue', Helvetica, Arial, sans-serif", fontSize: 9, letterSpacing: 3, color: "rgba(60,36,21,0.35)", mt: 0.25 }}>{t("footer.subbrand")}</Typography>
       </Box>
     </Box>
   );

@@ -99,7 +99,7 @@ function LoginPage({ onLogin }: { onLogin: (u: string, p: string) => Promise<voi
   return (
     <Box sx={{ minHeight: "100vh", display: "flex", alignItems: "center", justifyContent: "center", bgcolor: "background.default" }}>
       <Paper sx={{ p: 4, maxWidth: 360, textAlign: "center" }}>
-        <Typography variant="h5" sx={{ mb: 1, fontFamily: "Georgia, serif" }}>Cake &amp; Co.</Typography>
+        <Typography variant="h5" sx={{ mb: 1, fontFamily: "'Noto Serif SC', serif", letterSpacing: 3 }}>汀 · 作</Typography>
         <Typography variant="body2" sx={{ mb: 3, color: "text.secondary" }}>管理后台</Typography>
         <TextField label="用户名" value={username} onChange={(e) => { setUsername(e.target.value); setError(""); }} fullWidth autoFocus sx={{ mb: 2 }} onKeyDown={(e) => e.key === "Enter" && handleSubmit()} />
         <TextField label="密码" type="password" value={password} onChange={(e) => { setPassword(e.target.value); setError(""); }} fullWidth sx={{ mb: 2 }} onKeyDown={(e) => e.key === "Enter" && handleSubmit()} />
@@ -118,7 +118,7 @@ function AdminPanel({ user, onLogout }: { user: NonNullable<AuthUser>; onLogout:
     <Box sx={{ minHeight: "100vh", bgcolor: "background.default" }}>
       <AppBar position="sticky" sx={{ bgcolor: "#3C2415" }}>
         <Toolbar sx={{ justifyContent: "space-between" }}>
-          <Typography variant="h6" sx={{ fontFamily: "Georgia, serif" }}>Cake &amp; Co.</Typography>
+          <Typography variant="h6" sx={{ fontFamily: "'Noto Serif SC', serif", letterSpacing: 3 }}>汀 · 作</Typography>
           <Box sx={{ display: "flex", gap: 1, alignItems: "center" }}>
             <Typography variant="body2" sx={{ color: "rgba(255,255,255,0.7)", fontSize: 12 }}>{user.username} ({user.role})</Typography>
             <Button size="small" onClick={onLogout} startIcon={<LogoutIcon />} sx={{ color: "white", fontSize: 11 }}>退出</Button>

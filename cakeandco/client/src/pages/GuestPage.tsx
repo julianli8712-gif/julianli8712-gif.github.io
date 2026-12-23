@@ -10,7 +10,7 @@ import ReserveForm from "../components/guest/ReserveForm";
 import AIStudio from "../components/guest/AIStudio";
 import OrderLookup from "../components/guest/OrderLookup";
 import OrderDetail from "../components/guest/OrderDetail";
-import { BrandDot } from "../components/shared/BrandElements";
+import { BrandDot, BrandMark } from "../components/shared/BrandElements";
 import type { Cake, Reservation } from "../types";
 
 type View =
@@ -75,7 +75,7 @@ export default function GuestPage() {
       <AppBar position="sticky" sx={{ bgcolor: "background.paper", boxShadow: "none", borderBottom: "1px solid rgba(200,164,92,0.15)" }}>
         <Toolbar sx={{ justifyContent: "space-between" }}>
           <IconButton onClick={goHome} edge="start" disableRipple sx={{ p: 0 }}>
-            <BrandDot size={12} />
+            <BrandMark size={34} />
           </IconButton>
           <Box sx={{ textAlign: "center" }}>
             <Box sx={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 0.5 }}>

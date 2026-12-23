@@ -1,6 +1,6 @@
 import { useEffect, useState, useRef } from "react";
 import { Box, Typography, Card, CardContent, CardMedia, Chip } from "@mui/material";
-import { GoldDivider, FoilDot, CornerDot, foilShimmer } from "../shared/BrandElements";
+import { GoldDivider, FoilDot, CornerDot, BrandMark, foilShimmer } from "../shared/BrandElements";
 import { useTranslation } from "react-i18next";
 import { fetchCakes } from "../../services/api";
 import { useCakeLocale } from "../../services/locale";
@@ -44,12 +44,8 @@ export default function GuestHome({
     <Box>
       {/* Hero */}
       <Box sx={{ textAlign: "center", py: 6 }}>
-        <Box sx={{ position: "relative", display: "inline-block", mb: 3 }}>
-          <Box sx={{ width: 80, height: 80, borderRadius: "50%", bgcolor: "rgba(200,164,92,0.04)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-            <Box sx={{ width: 56, height: 56, borderRadius: "50%", bgcolor: "rgba(200,164,92,0.08)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-              <Box sx={{ width: 32, height: 32, borderRadius: "50%", background: "linear-gradient(135deg, #E8D080 0%, #C8A45C 30%, #B8922E 60%, #C8A45C 100%)", boxShadow: "0 3px 12px rgba(200,164,92,0.4), 0 1px 3px rgba(0,0,0,0.1), inset 0 1px 2px rgba(255,255,255,0.6)", animation: `${foilShimmer} 3s ease-in-out infinite` }} />
-            </Box>
-          </Box>
+        <Box sx={{ display: "flex", justifyContent: "center", mb: 2.5 }}>
+          <BrandMark size={92} />
         </Box>
 
         <Box sx={{ display: "flex", alignItems: "baseline", justifyContent: "center", gap: 0.5, mb: 0.5 }}>

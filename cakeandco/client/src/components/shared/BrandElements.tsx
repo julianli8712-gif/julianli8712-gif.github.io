@@ -11,6 +11,17 @@ export function BrandDot({ size = 8 }: { size?: number }) {
   return <Box component="span" sx={{ display: "inline-block", width: size, height: size, borderRadius: "50%", bgcolor: "secondary.main", flexShrink: 0 }} />;
 }
 
+export function BrandMark({ size = 48 }: { size?: number }) {
+  return (
+    <Box
+      component="img"
+      src="/icon.svg"
+      alt="汀·作"
+      sx={{ width: size, height: size, display: "block", flexShrink: 0 }}
+    />
+  );
+}
+
 export function FoilDot({ size = 8 }: { size?: number }) {
   return (
     <Box sx={{
